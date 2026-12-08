@@ -1,0 +1,4 @@
+{"id": "tool:autolith_job", "status": "ported", "piglet": "piglets/pig-autolith/extensions/autolith-bridge", "evidence": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp"}
+{"id": "tool:autolith_session", "status": "ported", "piglet": "piglets/pig-autolith/extensions/autolith-bridge", "evidence": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp"}
+{"id": "command:autolith", "status": "ported", "piglet": "piglets/pig-autolith/extensions/autolith-bridge", "evidence": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp"}
+{"id": "build:fuse-anchor", "status": "ported", "piglet": "piglets/pig-autolith/extensions/fuse-anchor", "evidence": ".github/workflows/ci.yml"}

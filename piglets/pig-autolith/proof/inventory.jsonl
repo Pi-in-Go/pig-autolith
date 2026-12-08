@@ -1,0 +1,4 @@
+{"id": "tool:autolith_job", "area": "tool", "title": "autolith_job Common Lisp bridge tool"}
+{"id": "tool:autolith_session", "area": "tool", "title": "autolith_session Common Lisp bridge tool"}
+{"id": "command:autolith", "area": "command", "title": "/autolith interactive command"}
+{"id": "build:fuse-anchor", "area": "build", "title": "Go fuse anchor with embedded SBCL Lisp image"}
