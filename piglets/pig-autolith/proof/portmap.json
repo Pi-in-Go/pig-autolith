@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "agent": "pig-autolith",
+  "inventoryFile": "inventory.json",
+  "entries": [
+    {
+      "id": "tool:autolith_job",
+      "status": "PORTED",
+      "code": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/autolith-bridge.lisp",
+          "symbol": "run-autolith-job"
+        }
+      ],
+      "unitTests": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
+          "symbol": "run-job-args/outcome"
+        }
+      ]
+    },
+    {
+      "id": "tool:autolith_session",
+      "status": "PORTED",
+      "code": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/autolith-bridge.lisp",
+          "symbol": "run-autolith-session"
+        }
+      ],
+      "unitTests": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
+          "symbol": "run-autolith-session-legacy/script-submission"
+        }
+      ]
+    },
+    {
+      "id": "command:autolith",
+      "status": "PORTED",
+      "code": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/autolith-bridge.lisp",
+          "symbol": "autolith"
+        }
+      ],
+      "unitTests": [
+        {
+          "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
+          "symbol": "autolith-cli-style/run-job-args"
+        }
+      ]
+    },
+    {
+      "id": "build:fuse-anchor",
+      "status": "PORTED",
+      "code": [
+        {
+          "file": "piglets/pig-autolith/extensions/fuse-anchor/extension.go",
+          "symbol": "Extension"
+        }
+      ],
+      "unitTests": [
+        {
+          "file": "piglets/pig-autolith/extensions/fuse-anchor/extension_test.go",
+          "symbol": "TestFuseAnchorEmptyContract"
+        },
+        {
+          "file": "piglets/pig-autolith/extensions/fuse-anchor/extension_test.go",
+          "symbol": "TestBridgeArtifactsAndMissingRuntimeDiagnostics"
+        }
+      ]
+    }
+  ]
+}
