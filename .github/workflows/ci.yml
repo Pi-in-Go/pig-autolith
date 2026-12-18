@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  PIG_COMMIT: '3a5a35ae8ae17f89288fbcc2fc5ed3397357e7ee' # PiG v0.9.0
+  PIG_COMMIT: 'f60fd482c6cf5add50499e6d4850b88c6f783629' # PiG v0.9.5
 
 jobs:
   verify:
@@ -25,10 +25,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check out PiG v0.9.0
+      - name: Check out PiG v0.9.5
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          repository: MichaelKinsy/PiG
+          repository: Pi-in-Go/PiG
           ref: ${{ env.PIG_COMMIT }}
           path: .pig-src
           persist-credentials: false
@@ -47,17 +47,11 @@ jobs:
             echo "$unformatted"
             exit 1
           fi
-          WORK_DIR=$(mktemp -d)
-          cat > "$WORK_DIR/go.work" <<EOF
-          go 1.26.0
-          use (
-            $PWD/piglets/pig-autolith/extensions/fuse-anchor
-          )
-          replace github.com/MichaelKinsy/PiG/extensions/sdk => $PWD/.pig-src/extensions/sdk
-          EOF
-          GOWORK="$WORK_DIR/go.work" go -C piglets/pig-autolith/extensions/fuse-anchor vet ./...
+          GOWORK=off go -C piglets/pig-autolith/extensions/fuse-anchor vet ./...
+          GOWORK=off GOOS=windows go -C piglets/pig-autolith/extensions/fuse-anchor vet ./...
+          GOWORK=off go -C piglets/pig-autolith/extensions/fuse-anchor test -race -count=1 ./...
 
-      - name: Build PiG v0.9.0
+      - name: Build PiG v0.9.5
         run: |
           set -euo pipefail
           mkdir -p .pig-bin

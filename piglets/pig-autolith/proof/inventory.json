@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "origin": "original",
+  "package": {
+    "name": "pig-autolith",
+    "version": "0.1.0",
+    "repoUrl": "https://github.com/Pi-in-Go/pig-autolith",
+    "architecture": "original-lisp-bridge-with-go-fuse-anchor"
+  },
+  "items": [
+    {
+      "id": "tool:autolith_job",
+      "category": "tool",
+      "name": "autolith_job Common Lisp bridge tool",
+      "upstreamRef": "autolith-bridge/autolith_job"
+    },
+    {
+      "id": "tool:autolith_session",
+      "category": "tool",
+      "name": "autolith_session Common Lisp bridge tool",
+      "upstreamRef": "autolith-bridge/autolith_session"
+    },
+    {
+      "id": "command:autolith",
+      "category": "command",
+      "name": "/autolith interactive command",
+      "upstreamRef": "autolith-bridge/command:autolith"
+    },
+    {
+      "id": "build:fuse-anchor",
+      "category": "build",
+      "name": "Go fuse anchor with embedded SBCL Lisp image",
+      "upstreamRef": "fuse-anchor/Extension"
+    }
+  ]
+}

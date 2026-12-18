@@ -15,7 +15,7 @@
 
 ---
 
-`pig-autolith` packages a Common Lisp ASDF extension (`autolith-bridge`) with a fused [PiG](https://github.com/MichaelKinsy/PiG) binary to run [Autolith](https://autolith.rocks) jobs and sessions.
+`pig-autolith` packages a Common Lisp ASDF extension (`autolith-bridge`) with a fused [PiG](https://github.com/Pi-in-Go/PiG) binary to run [Autolith](https://autolith.rocks) jobs and sessions.
 
 ## Requirements
 
