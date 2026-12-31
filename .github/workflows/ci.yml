@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  PIG_COMMIT: 'f60fd482c6cf5add50499e6d4850b88c6f783629' # PiG v0.9.5
+  PIG_COMMIT: '0bb694b81fec37c898384b1b33948f79711cb67d' # PiG main (pre-1.0.0)
 
 jobs:
   verify:
@@ -25,7 +25,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check out PiG v0.9.5
+      - name: Check out PiG
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           repository: Pi-in-Go/PiG
@@ -51,7 +51,7 @@ jobs:
           GOWORK=off GOOS=windows go -C piglets/pig-autolith/extensions/fuse-anchor vet ./...
           GOWORK=off go -C piglets/pig-autolith/extensions/fuse-anchor test -race -count=1 ./...
 
-      - name: Build PiG v0.9.5
+      - name: Build PiG
         run: |
           set -euo pipefail
           mkdir -p .pig-bin
