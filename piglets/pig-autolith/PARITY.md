@@ -5,7 +5,7 @@
 - **Origin:** `original` (Common Lisp ASDF bridge + Go fuse anchor)
 - **Version:** `0.1.0`
 - **Repo:** https://github.com/Pi-in-Go/pig-autolith
-- **External Runtime (not bundled):** Autolith (`https://autolith.rocks`, Lambda Symbolics, ISC; supports `0.67.47`–`0.67.66` scripted sessions and legacy `0.67.24`–`0.67.46` detached `localgroup` sessions) + SBCL `2.6.9` (pinned SHA-256 in `scripts/install-sbcl-linux.sh`)
+- **External Runtime (not bundled):** Autolith (`https://autolith.rocks`, Lambda Symbolics, ISC; targets `v0.85.0` `cac1dc15ef9a641b908c97a39a707e37dd6460ee`: `0.68.0`–`0.85.0` scripted primary sessions without `run-job` or child roles, `0.67.47`–`0.67.66` scripted sessions plus `run-job` events, and legacy `0.67.24`–`0.67.46` detached `localgroup` sessions) + SBCL `2.6.9` (pinned SHA-256 in `scripts/install-sbcl-linux.sh`)
 
 ## Summary
 

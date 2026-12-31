@@ -15,7 +15,7 @@
       "unitTests": [
         {
           "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
-          "symbol": "run-job-args/outcome"
+          "symbol": "job-mode-for-version/run-job-args/outcome/run-autolith-job"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "unitTests": [
         {
           "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
-          "symbol": "run-autolith-session-legacy/script-submission"
+          "symbol": "scripted-session-args/extract-script-answer/run-autolith-session-legacy/script-submission"
         }
       ]
     },
@@ -47,7 +47,7 @@
       "unitTests": [
         {
           "file": "piglets/pig-autolith/extensions/autolith-bridge/tests/parser-tests.lisp",
-          "symbol": "autolith-cli-style/run-job-args"
+          "symbol": "autolith-cli-style/job-permissions/run-autolith-job"
         }
       ]
     },
