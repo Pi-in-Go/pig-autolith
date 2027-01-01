@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pi-in-Go/pig-autolith/main/assets/card.webp" alt="pig-autolith — PiG Piglet" width="100%">
+</p>
+
 # pig-autolith
 
 PiG with **autolith-bridge**, a Common Lisp extension that hands work to [Autolith](https://autolith.rocks), a self-modifying
